@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Randolf Nombrado — Editor/Videographer</title>
+  <meta name="description" content="Portfolio — Randolf Nombrado, Editor/Videographer" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { accent: '#b91c1c' } } } };
+  </script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>html{scroll-behavior:smooth}</style>
+</head>
+<body class="bg-neutral-950 text-neutral-100">
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 border-b border-white/10 bg-neutral-950/80 backdrop-blur">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between">
+      <a href="#home" class="font-semibold tracking-tight">Randolf Nombrado</a>
+      <button id="menuBtn" class="sm:hidden px-3 py-1.5 rounded-lg border border-white/20" aria-label="Toggle menu">Menu</button>
+      <div id="menu" class="hidden sm:flex items-center gap-2">
+        <a href="#work" class="px-3 py-1.5 rounded-lg hover:bg-white/10">Work</a>
+        <a href="#brands" class="px-3 py-1.5 rounded-lg hover:bg-white/10">Clients</a>
+        <a href="#about" class="px-3 py-1.5 rounded-lg hover:bg-white/10">About</a>
+        <a href="#contact" class="px-3 py-1.5 rounded-lg hover:bg-white/10">Contact</a>
+        <a href="Randolf Nombrado Resume.pdf" download class="ml-2 px-3 py-1.5 rounded-lg bg-accent text-white hover:opacity-90">Download Résumé</a>
+      </div>
+    </nav>
+    <div id="mobileMenu" class="sm:hidden hidden border-t border-white/10 bg-neutral-950">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2 grid gap-1">
+        <a href="#work" class="px-3 py-2 rounded-lg hover:bg-white/10">Work</a>
+        <a href="#brands" class="px-3 py-2 rounded-lg hover:bg-white/10">Clients</a>
+        <a href="#about" class="px-3 py-2 rounded-lg hover:bg-white/10">About</a>
+        <a href="#contact" class="px-3 py-2 rounded-lg hover:bg-white/10">Contact</a>
+        <a href="Randolf Nombrado Resume.pdf" download class="px-3 py-2 rounded-lg bg-accent text-white hover:opacity-90 text-center">Download Résumé</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="max-w-6xl mx-auto px-4 sm:px-6 py-8 sm:py-12">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Randolf Nombrado</h1>
+        <p class="mt-2 text-xl text-neutral-300">Editor/Videographer</p>
+        <p class="mt-4 text-neutral-300/90 max-w-xl">
+          I love video, it's what I do! From YouTube content about rock, hip-hop and Marvel movies to live event videography,
+          I'll never turn down an opportunity to hold a camera or make a video. Here's to creating something awesome 🍻
+        </p>
+        <div class="mt-6 flex flex-wrap items-center gap-3">
+          <a href="#work" class="px-4 py-2 rounded-xl bg-accent text-white font-semibold">View Work</a>
+          <a href="#contact" class="px-4 py-2 rounded-xl border border-white/20 hover:bg-white/10">Contact</a>
+          <a href="Randolf Nombrado Resume.pdf" download class="px-4 py-2 rounded-xl border border-white/20 hover:bg-white/10">Download Résumé</a>
+        </div>
+      </div>
+      <div class="rounded-xl overflow-hidden border border-white/10">
+        <img src="hero.jpg" alt="Randolf Nombrado working with camera" class="w-full h-full object-cover">
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section id="stats" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-5 flex flex-col items-start">
+        <i class="fa-solid fa-calendar text-2xl text-accent mb-3" aria-hidden="true"></i>
+        <div class="text-sm text-neutral-400">Years of Experience</div>
+        <div class="text-3xl font-extrabold mt-1">5+</div>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-5 flex flex-col items-start">
+        <i class="fa-solid fa-laptop-code text-2xl text-accent mb-3" aria-hidden="true"></i>
+        <div class="text-sm text-neutral-400">Proficient Programs</div>
+        <div class="mt-1 font-medium text-neutral-200">Adobe Premiere • Final Cut Pro • Apple Motion • After Effects</div>
+      </div>
+      <div class="rounded-2xl border border-white/10 bg-white/5 p-5 flex flex-col items-start">
+        <i class="fa-solid fa-video text-2xl text-accent mb-3" aria-hidden="true"></i>
+        <div class="text-sm text-neutral-400">Gear I Use</div>
+        <div class="mt-1 font-medium text-neutral-200">SONY FX3 • SONY FX30</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CLIENT LOGOS -->
+  <section id="brands" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+    <h2 class="text-2xl sm:text-3xl font-bold">Trusted By</h2>
+    <p class="text-neutral-300 mt-1 mb-6">Brands and partners I've had the privilege to create for.</p>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 items-center">
+      <img src="images (1).jpg" alt="Lids" title="Lids" class="h-20 object-contain grayscale hover:grayscale-0 transition rounded-lg mx-auto" onerror="this.src='https://via.placeholder.com/200x80?text=Lids';"/>
+      <img src="images.png" alt="True Religion" title="True Religion" class="h-20 object-contain grayscale hover:grayscale-0 transition rounded-lg mx-auto" onerror="this.src='https://via.placeholder.com/200x80?text=True+Religion';"/>
+      <img src="XXL_magazine.png" alt="XXL Magazine" title="XXL Magazine" class="h-20 object-contain grayscale hover:grayscale-0 transition rounded-lg mx-auto" onerror="this.src='https://via.placeholder.com/200x80?text=XXL+Magazine';"/>
+      <img src="Loudwirelogo.png" alt="Loudwire" title="Loudwire" class="h-20 object-contain grayscale hover:grayscale-0 transition rounded-lg mx-auto" onerror="this.src='https://via.placeholder.com/200x80?text=Loudwire';"/>
+      <img src="unnamed (1).jpg" alt="ScreenCrush" title="ScreenCrush" class="h-20 object-contain grayscale hover:grayscale-0 transition rounded-lg mx-auto" onerror="this.src='https://via.placeholder.com/200x80?text=ScreenCrush';"/>
+      <img src="website-logo-01.png" alt="Enchanted Celebrations Wedding Videography" title="Enchanted Celebrations Wedding Videography" class="h-28 object-contain grayscale hover:grayscale-0 transition rounded-lg mx-auto" onerror="this.src='https://via.placeholder.com/250x120?text=Enchanted+Celebrations';"/>
+    </div>
+  </section>
+
+  <!-- SELECTED WORK -->
+  <section id="work" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+    <h2 class="text-2xl sm:text-3xl font-bold">Selected Work</h2>
+    <p class="text-neutral-300 mt-1 mb-6">A mix of music, fashion/editorial, and pop culture pieces.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- Project 1 -->
+      <a href="https://www.youtube.com/watch?v=xdsrMnwIiX4" target="_blank" rel="noreferrer" class="group rounded-xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/10 transition">
+        <div class="aspect-video overflow-hidden bg-white/5">
+          <img loading="lazy" src="https://img.youtube.com/vi/xdsrMnwIiX4/hqdefault.jpg" alt="Three Days Grace — Barry Stock plays his favorite riffs" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+        </div>
+        <div class="p-4">
+          <div class="text-xs font-medium text-accent/90">Videographer</div>
+          <div class="mt-1 font-semibold text-white">Three Days Grace's Barry Stock Plays His Favorite Riffs</div>
+        </div>
+      </a>
+      <!-- Project 2 -->
+      <a href="https://www.youtube.com/watch?v=HmYHk7bC2xE&t=154s" target="_blank" rel="noreferrer" class="group rounded-xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/10 transition">
+        <div class="aspect-video overflow-hidden bg-white/5">
+          <img loading="lazy" src="https://img.youtube.com/vi/HmYHk7bC2xE/hqdefault.jpg" alt="GloRilla and Sexyy Red Interview Each Other" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+        </div>
+        <div class="p-4">
+          <div class="text-xs font-medium text-accent/90">Videographer</div>
+          <div class="mt-1 font-semibold text-white">GloRilla and Sexyy Red Interview Each Other</div>
+        </div>
+      </a>
+      <!-- Project 3 -->
+      <a href="https://www.youtube.com/watch?v=LEmsLmB9kNg&t=22s" target="_blank" rel="noreferrer" class="group rounded-xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/10 transition">
+        <div class="aspect-video overflow-hidden bg-white/5">
+          <img loading="lazy" src="https://img.youtube.com/vi/LEmsLmB9kNg/hqdefault.jpg" alt="True Religion BTS — 2025 XXL Freshman Class" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+        </div>
+        <div class="p-4">
+          <div class="text-xs font-medium text-accent/90">Videographer & Editor</div>
+          <div class="mt-1 font-semibold text-white">True Religion Presents: BTS of the 2025 XXL Freshman Class Shoot</div>
+        </div>
+      </a>
+      <!-- Project 4 -->
+      <a href="https://www.youtube.com/watch?v=MDnzKm-gG3s&t=381s" target="_blank" rel="noreferrer" class="group rounded-xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/10 transition">
+        <div class="aspect-video overflow-hidden bg-white/5">
+          <img loading="lazy" src="https://img.youtube.com/vi/MDnzKm-gG3s/hqdefault.jpg" alt="Did Fantastic Four: First Steps Fall Short at the Box Office?" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+        </div>
+        <div class="p-4">
+          <div class="text-xs font-medium text-accent/90">Lead Editor</div>
+          <div class="mt-1 font-semibold text-white">Did Fantastic Four: First Steps Fall Short at the Box Office?</div>
+        </div>
+      </a>
+      <!-- Project 5: Instagram -->
+      <a href="https://www.instagram.com/reel/DFxp3qgxrW4/" target="_blank" rel="noreferrer" class="group rounded-xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/10 transition">
+        <div class="aspect-video overflow-hidden bg-white/5 grid place-items-center">
+          <img loading="lazy" src="Capture.PNG" alt="LIDS – XXL Branded Content Collaboration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.src='https://via.placeholder.com/640x360?text=LIDS+XXL+Collab';"/>
+        </div>
+        <div class="p-4">
+          <div class="text-xs font-medium text-accent/90">Videographer</div>
+          <div class="mt-1 font-semibold text-white">LIDS – XXL Branded Content Collaboration</div>
+        </div>
+      </a>
+      <!-- Project 6: New YouTube -->
+      <a href="https://www.youtube.com/watch?v=B4fbmMMtP24" target="_blank" rel="noreferrer" class="group rounded-xl overflow-hidden border border-white/10 bg-white/5 hover:bg-white/10 transition">
+        <div class="aspect-video overflow-hidden bg-white/5">
+          <img loading="lazy" src="https://img.youtube.com/vi/B4fbmMMtP24/hqdefault.jpg" alt="The Bittners Wedding Video" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
+        </div>
+        <div class="p-4">
+          <div class="text-xs font-medium text-accent/90">Videographer & Editor</div>
+          <div class="mt-1 font-semibold text-white">The Bittners Wedding Video</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+    <h2 class="text-2xl sm:text-3xl font-bold">About me 🎥</h2>
+    <div class="rounded-xl border border-white/10 p-6 bg-white/5 mt-6">
+      <p class="leading-relaxed text-neutral-100">
+        With 5 years of experience working on film sets, producing online content, and filming for incredible brands, I can’t imagine my life without video.
+        For me, it’s more than just hitting record — it’s about crafting an <em>experience</em>.
+        Every project is a chance to tell a story that makes people feel something, whether that’s laughter, tears, or inspiration.
+        I approach each shot and edit with intention, blending creativity and technical skill to create content that truly connects with an audience.
+        I thrive in fast-paced environments, adapting quickly to capture moments as they happen.
+        At the end of the day, my goal is simple: to deliver work that not only looks great, but leaves a lasting impression.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="max-w-6xl mx-auto px-4 sm:px-6 py-8">
+    <h2 class="text-2xl sm:text-3xl font-bold">Contact</h2>
+    <div class="rounded-xl border border-white/10 p-6 bg-white/5 mt-6">
+      <div class="flex flex-col sm:flex-row sm:items-center gap-4">
+        <a href="mailto:rj.nombrado@gmail.com" class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-accent text-white font-semibold hover:opacity-90"><i class="fa-solid fa-envelope mr-2"></i>Email: rj.nombrado@gmail.com</a>
+        <a href="tel:+16315041141" class="inline-flex items-center justify-center px-4 py-2 rounded-xl border border-white/20 hover:bg-white/10"><i class="fa-solid fa-phone mr-2"></i>Phone: 631-504-1141</a>
+        <a href="https://www.linkedin.com/in/randolf-nombrado-379155144/" target="_blank" rel="noreferrer" class="inline-flex items-center justify-center px-4 py-2 rounded-xl border border-white/20 hover:bg-white/10"><i class="fa-brands fa-linkedin mr-2"></i>LinkedIn: Randolf Nombrado</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-neutral-950">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-center justify-between gap-2 border-t border-white/10">
+      <div class="text-sm text-neutral-400">© <span id="year"></span> Randolf Nombrado. All rights reserved.</div>
+      <div class="flex items-center gap-3 text-sm">
+        <a href="mailto:rj.nombrado@gmail.com" class="hover:text-white">rj.nombrado@gmail.com</a>
+        <span class="text-neutral-600">•</span>
+        <a href="https://www.linkedin.com/in/randolf-nombrado-379155144/" target="_blank" rel="noreferrer" class="hover:text-white">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const btn = document.getElementById('menuBtn');
+    const mobile = document.getElementById('mobileMenu');
+    if (btn) btn.addEventListener('click', () => mobile.classList.toggle('hidden'));
+  </script>
+</body>
+</html>
